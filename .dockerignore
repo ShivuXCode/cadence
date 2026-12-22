@@ -1,0 +1,9 @@
+.venv
+__pycache__
+.git
+*.pyc
+.DS_Store
+FOODWISE_.ipynb
+Dataset Propely.csv
+test.csv
+truth.csv
