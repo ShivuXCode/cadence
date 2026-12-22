@@ -1,13 +1,3 @@
----
-title: Cadence
-emoji: 📊
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-app_port: 7860
-pinned: false
----
-
 # Cadence — Retail Demand & Surplus Intelligence
 
 Daily store demand forecasting, surplus risk classification, and operational recommendations powered by Gradient Boosting regression and an optional local FLAN-T5 advisor.
@@ -25,6 +15,7 @@ pip install -r requirements.txt
 python -m streamlit run app.py
 ```
 
-## Deploying to Hugging Face Spaces (Docker)
+## Deployment
 
-This repository includes a `Dockerfile` configured for Hugging Face Spaces (`sdk: docker`, `app_port: 7860`). Push this repository to a Docker Space or connect it via Git.
+- **Streamlit Community Cloud**: Point a new app at `app.py` (customizable `*.streamlit.app` URL).
+- **Docker / Render**: Use the included [Dockerfile](Dockerfile) (listens on port `7860`).
